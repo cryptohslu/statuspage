@@ -1,7 +1,7 @@
 url: https://matrix.crypto-lab.ch
-status: degraded
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-17T03:02:01.941Z
+status: up
+code: 200
+responseTime: 615
+lastUpdated: 2026-12-17T08:49:02.233Z
 startTime: 2026-02-02T09:04:57.748Z
 generator: Upptime <https://github.com/upptime/upptime>
