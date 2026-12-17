@@ -1,7 +1,7 @@
 url: https://drand.crypto-lab.ch/v2/beacons/quicknet/info
-status: up
-code: 200
-responseTime: 607
-lastUpdated: 2026-12-16T10:04:18.701Z
+status: degraded
+code: 0
+responseTime: 0
+lastUpdated: 2026-12-17T00:22:59.935Z
 startTime: 2026-02-02T07:30:13.107Z
 generator: Upptime <https://github.com/upptime/upptime>
